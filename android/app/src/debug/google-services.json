@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "175564541862",
+    "project_id": "pafoma-stg",
+    "storage_bucket": "pafoma-stg.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175564541862:android:fa719a9a018922b4bb0967",
+        "android_client_info": {
+          "package_name": "com.paracel.oyama.stg"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu_Fe4wxVWkTpoh6N7u6IN7kplIom3FvE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

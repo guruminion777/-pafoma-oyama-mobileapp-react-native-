@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PAFOMA</string>
+    <string name="gcm_channel_id">pafoma-channel-id</string>
+</resources>

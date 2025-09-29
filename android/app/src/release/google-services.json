@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "286923906162",
+    "project_id": "pafoma-2b953",
+    "storage_bucket": "pafoma-2b953.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:286923906162:android:259c587953e1ec105876eb",
+        "android_client_info": {
+          "package_name": "com.paracel.oyama"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "286923906162-u5g8sonjkcqjia2h4ief780gki31aes0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdBpJ91_V6GjSWA0MEdr5aSpN_FpbOTTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "286923906162-u5g8sonjkcqjia2h4ief780gki31aes0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "286923906162-97jd3sutlk9a532dqg7giqcebsvb0go6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.pafoma.paracel"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

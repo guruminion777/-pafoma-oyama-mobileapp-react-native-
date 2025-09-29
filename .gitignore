@@ -1,0 +1,10 @@
+android/.idea
+node_modules
+ios/AuctionLiveStream.xcworkspace
+ios/Pods
+ios/Podfile.lock
+ios/AuctionLiveStream.xcodeproj
+android/.gradle
+android/app/build
+.DS_Store
+.env
